@@ -8,6 +8,9 @@
 
 /* Begin PBXBuildFile section */
 		E0D9940B2E54AE2200EF98BB /* StreamIOSFacadeKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E0D994022E54AE2200EF98BB /* StreamIOSFacadeKit.framework */; };
+		E0D9941F2E54AEED00EF98BB /* StreamVideo in Frameworks */ = {isa = PBXBuildFile; productRef = E0D9941E2E54AEED00EF98BB /* StreamVideo */; };
+		E0D994212E54AEED00EF98BB /* StreamVideoSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = E0D994202E54AEED00EF98BB /* StreamVideoSwiftUI */; };
+		E0D994232E54AEED00EF98BB /* StreamVideoUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = E0D994222E54AEED00EF98BB /* StreamVideoUIKit */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -56,6 +59,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E0D994212E54AEED00EF98BB /* StreamVideoSwiftUI in Frameworks */,
+				E0D994232E54AEED00EF98BB /* StreamVideoUIKit in Frameworks */,
+				E0D9941F2E54AEED00EF98BB /* StreamVideo in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +125,9 @@
 			);
 			name = StreamIOSFacadeKit;
 			packageProductDependencies = (
+				E0D9941E2E54AEED00EF98BB /* StreamVideo */,
+				E0D994202E54AEED00EF98BB /* StreamVideoSwiftUI */,
+				E0D994222E54AEED00EF98BB /* StreamVideoUIKit */,
 			);
 			productName = StreamIOSFacadeKit;
 			productReference = E0D994022E54AE2200EF98BB /* StreamIOSFacadeKit.framework */;
@@ -159,6 +168,7 @@
 				TargetAttributes = {
 					E0D994012E54AE2200EF98BB = {
 						CreatedOnToolsVersion = 16.2;
+						LastSwiftMigration = 1620;
 					};
 					E0D994092E54AE2200EF98BB = {
 						CreatedOnToolsVersion = 16.2;
@@ -174,6 +184,9 @@
 			);
 			mainGroup = E0D993F82E54AE2200EF98BB;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E0D9941D2E54AEED00EF98BB /* XCRemoteSwiftPackageReference "stream-video-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = E0D994032E54AE2200EF98BB /* Products */;
 			projectDirPath = "";
@@ -232,6 +245,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEFINES_MODULE = YES;
@@ -255,6 +269,7 @@
 				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -264,6 +279,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEFINES_MODULE = YES;
@@ -297,6 +313,7 @@
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
@@ -363,6 +380,7 @@
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
@@ -478,6 +496,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E0D9941D2E54AEED00EF98BB /* XCRemoteSwiftPackageReference "stream-video-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/GetStream/stream-video-swift.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.30.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E0D9941E2E54AEED00EF98BB /* StreamVideo */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E0D9941D2E54AEED00EF98BB /* XCRemoteSwiftPackageReference "stream-video-swift" */;
+			productName = StreamVideo;
+		};
+		E0D994202E54AEED00EF98BB /* StreamVideoSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E0D9941D2E54AEED00EF98BB /* XCRemoteSwiftPackageReference "stream-video-swift" */;
+			productName = StreamVideoSwiftUI;
+		};
+		E0D994222E54AEED00EF98BB /* StreamVideoUIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E0D9941D2E54AEED00EF98BB /* XCRemoteSwiftPackageReference "stream-video-swift" */;
+			productName = StreamVideoUIKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = E0D993F92E54AE2200EF98BB /* Project object */;
 }
